@@ -12,10 +12,10 @@
 Summary:	Source code viewing library
 Name:		gtksourceview2
 Version:	2.11.2
-Release:	20
+Release:	21
 License:	GPLv2+
 Group:		Editors
-Url:		https://people.ecsc.co.uk/~matt/downloads/rpms/gtksourceview/
+Url:		https://wiki.gnome.org/Projects/GtkSourceView
 Source0:	http://ftp.gnome.org/pub/GNOME/sources/gtksourceview/%{url_ver}/gtksourceview-%{version}.tar.bz2
 Patch1:		gtksourceview-2.11-fix-GCONST-def.patch
 Patch2: 	gtksourceview-2.11-glib-unicode-constant.patch
